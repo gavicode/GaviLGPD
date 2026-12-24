@@ -1,14 +1,32 @@
-<p align="center">
-  <img src="assets/cover.png" alt="lgpd-ropa-kit · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-pt.png" alt="GaviLGPD" width="100%"></p>
 
-# lgpd-ropa-kit
+<h1 align="center">GaviLGPD</h1>
+<p align="center"><b>Inventário dos dados pessoais da empresa, organizado e versionado.</b></p>
 
-[![CI](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml)
+<div align="center">
+
+[![CI](https://github.com/gavicode/GaviLGPD/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviLGPD/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20a%203.13-blue)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
-[English](README.md) | Português
+</div>
+
+<p align="center"><a href="README.md">English</a> · <b>Português</b></p>
+
+## ▶ Veja funcionando
+
+<a href="https://gavicode.github.io/assets/video/ropa.mp4"><img src="assets/gavi/demo.gif" alt="GaviLGPD demo" width="100%"></a>
+
+<sub>Clique para ver o vídeo completo · dados 100% fictícios</sub>
+
+## Em 30 segundos
+
+| | |
+|---|---|
+| **A dor** | O registro de tratamento de dados (RoPA) vive em planilhas soltas. |
+| **O que faz** | Inventário em YAML versionado, com bases legais e rascunho de RIPD. |
+| **O resultado** | Conformidade vira processo contínuo, não planilha esquecida. |
+| **Para quem é** | DPOs e empresas que precisam provar conformidade com a LGPD. |
 
 Mantenha o Registro das Operações de Tratamento (art. 37 da LGPD) em arquivos YAML num
 repositório Git, valide contra um schema e contra as regras da lei, e gere um relatório HTML e
@@ -36,7 +54,7 @@ ganha revisão por pull request, histórico e comparação de versões, e é con
 Precisa do Python 3.10 ou mais novo.
 
 ```bash
-pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
+pip install git+https://github.com/gavicode/GaviLGPD.git
 ```
 
 ## Uso rápido
@@ -156,7 +174,7 @@ operação trata dado sensível ou dado de criança ou adolescente. Use `risk.re
 Guarde o inventário num repositório próprio e adicione um workflow:
 
 ```yaml
-- run: pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
+- run: pip install git+https://github.com/gavicode/GaviLGPD.git
 - run: ropa-kit validate inventario
 - run: ropa-kit report inventario -o ropa.html
 ```

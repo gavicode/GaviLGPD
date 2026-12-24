@@ -1,14 +1,32 @@
-<p align="center">
-  <img src="assets/cover.png" alt="lgpd-ropa-kit · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-en.png" alt="GaviLGPD" width="100%"></p>
 
-# lgpd-ropa-kit
+<h1 align="center">GaviLGPD</h1>
+<p align="center"><b>An inventory of the company's personal data, organized and versioned.</b></p>
 
-[![CI](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml)
+<div align="center">
+
+[![CI](https://github.com/gavicode/GaviLGPD/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviLGPD/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-English | [Português](README.pt-BR.md)
+</div>
+
+<p align="center"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
+
+## ▶ See it working
+
+<a href="https://gavicode.github.io/assets/video/ropa.mp4"><img src="assets/gavi/demo.gif" alt="GaviLGPD demo" width="100%"></a>
+
+<sub>Click to watch the full video · 100% fictional data</sub>
+
+## In 30 seconds
+
+| | |
+|---|---|
+| **The problem** | The record of processing (RoPA) lives in scattered spreadsheets. |
+| **What it does** | Versioned YAML inventory with legal bases and a DPIA draft. |
+| **The result** | Compliance becomes a process, not a forgotten spreadsheet. |
+| **Who it's for** | DPOs and companies that must prove privacy-law compliance. |
 
 Keep the LGPD Record of Processing Activities (RoPA, art. 37) as YAML files in a Git repository,
 validate it against a schema and the rules of the law, and turn it into a clean HTML report and
@@ -36,7 +54,7 @@ review, history and diffs for free, and checks it every time it changes.
 Requires Python 3.10 or newer.
 
 ```bash
-pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
+pip install git+https://github.com/gavicode/GaviLGPD.git
 ```
 
 ## Quick start
@@ -156,7 +174,7 @@ override that decision for a specific operation.
 Keep the inventory in its own repository and add a workflow:
 
 ```yaml
-- run: pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
+- run: pip install git+https://github.com/gavicode/GaviLGPD.git
 - run: ropa-kit validate inventario
 - run: ropa-kit report inventario -o ropa.html
 ```
