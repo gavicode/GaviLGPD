@@ -5,6 +5,7 @@ Bug reports and pull requests are welcome.
 1. Open an issue first for anything bigger than a small fix, so we can agree on the approach.
 2. New rules need a code (`R0NN`), a message in Portuguese and English in `messages.py`, a test
    for the case that fires and one for the case that does not, and a line in both READMEs.
+   Any other change in behavior comes with a test too.
 3. Use made-up data only: "Empresa Exemplo Ltda", the `exemplo.test` domain and fictional
    processors. Never commit a real inventory.
 4. If you change the sample or the report, regenerate `examples/` and `docs/` (see the README).

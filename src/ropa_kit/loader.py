@@ -55,13 +55,19 @@ def load_schema() -> dict:
 def _read(root: Path, path: Path) -> Document:
     rel = path.relative_to(root).as_posix()
     try:
-        data = yaml.load(path.read_text(encoding="utf-8"), Loader=_Loader)
+        # _Loader is a SafeLoader: it never builds Python objects from the file
+        data = yaml.load(path.read_text(encoding="utf-8"), Loader=_Loader)  # nosec B506
     except yaml.YAMLError as exc:
         mark = getattr(exc, "problem_mark", None)
         where = f" (line {mark.line + 1})" if mark is not None else ""
         return Document(rel, None, f"{getattr(exc, 'problem', None) or exc}{where}")
     except UnicodeDecodeError:
         return Document(rel, None, "file is not UTF-8")
+    except ValueError as exc:  # e.g. "!!int abc", which the YAML library does not report as a syntax error
+        return Document(rel, None, f"invalid value: {exc}")
+    except OSError as exc:
+        # permission denied, file locked by a sync client, a folder named like *.yaml...
+        return Document(rel, None, f"cannot read file: {exc.strerror or exc}")
     return Document(rel, data)
 
 

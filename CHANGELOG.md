@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- A file that cannot be read is now reported as a finding instead of stopping `validate`.
+- Security policy with a private contact.
+- The code goes through Bandit on every push, and the check for known flaws in the libraries now
+  fails when it finds one (before, it always passed).
+
 ## 1.0.0 (2026-11-26)
 
 First release.
